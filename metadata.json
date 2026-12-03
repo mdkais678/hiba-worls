@@ -1,0 +1,6 @@
+{
+  "name": "A World Made for Hiba",
+  "description": "An interactive 3D virtual memory museum created by Kais for Hiba, featuring connected white gallery rooms, framed photographs, cinema video screens, and hand-holding 3D characters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
